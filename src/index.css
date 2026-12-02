@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #06382D;
+    --brand-deep: #042D24;
+    --brand-dark: #05271F;
+    --brand-accent: #A5E52D;
+    --brand-accent-hover: #8FCB20;
+    --surface-bg: #F4F6F3;
+    --surface-light: #FAFBF9;
+    --text-primary: #12241E;
+    --text-secondary: #69756F;
+    --border-hairline: #E4EAE5;
+    --font-display: 'Manrope', 'Hind Siliguri', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background-color: var(--surface-bg);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Interactive Cursor Contract */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  select:not(:disabled),
+  a[href],
+  summary,
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  input[type="file"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  textarea:disabled {
+    cursor: not-allowed;
+  }
+
+  input[type="text"]:not(:disabled),
+  input[type="email"]:not(:disabled),
+  input[type="password"]:not(:disabled),
+  input[type="search"]:not(:disabled),
+  input[type="number"]:not(:disabled),
+  input[type="url"]:not(:disabled),
+  input[type="date"]:not(:disabled),
+  textarea:not(:disabled) {
+    cursor: text;
+  }
+
+  /* Consistent accessible focus outlines */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #A5E52D;
+    outline-offset: 2px;
+  }
+}
+
+/* Tactile micro-feedback on standard clickable buttons */
+.btn-tactile {
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.btn-tactile:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Subtle hero grid matching visual reference */
+.hero-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(165, 229, 45, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(165, 229, 45, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Perspective hero showcase frame */
+.hero-perspective {
+  perspective: 1400px;
+}
+
+.hero-tilt-frame {
+  transform: rotateX(4deg);
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 420ms ease;
+}
+
+.hero-tilt-frame:hover {
+  transform: rotateX(0deg) translateY(-2px);
+}
+
+/* Subtle custom scrollbars for drawers and tables */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(18, 36, 30, 0.16);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(18, 36, 30, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .hero-tilt-frame {
+    transform: none !important;
+  }
+}

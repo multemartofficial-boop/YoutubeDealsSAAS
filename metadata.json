@@ -1,0 +1,6 @@
+{
+  "name": "Kordia — Creator Business Operating System",
+  "description": "Unified workspace for creators to manage brand deals, contracts, deliverables, compliance intelligence, invoicing, and revenue analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1443 @@
+# MASTER BUILD PROMPT — PREMIUM CREATOR BUSINESS OPERATING SYSTEM
+
+You are a world-class product designer, senior SaaS architect, senior full-stack engineer, security engineer, and product strategist.
+
+Your task is to DESIGN AND BUILD a complete, production-oriented SaaS platform for content creators.
+
+This is NOT a landing-page-only project, NOT a static dashboard prototype, and NOT a generic AI wrapper.
+
+Build a complete, connected SaaS product with:
+1. Public marketing website.
+2. Customer authentication and onboarding.
+3. Complete creator dashboard.
+4. Brand Deal Operations.
+5. AI-powered Compliance Intelligence.
+6. Creator Business Intelligence.
+7. Subscription and payment management.
+8. A separate, private Super Admin Control Center.
+9. Supabase-powered backend.
+10. Bangladesh-supported UddoktaPay payment integration.
+
+The final product must look and feel like an established international technology company.
+
+---
+
+# PART 1 — PRODUCT IDENTITY
+
+## Product Concept
+
+A unified Creator Business Operating System.
+
+The platform helps independent content creators, influencers, YouTubers, UGC creators, podcasters, and creator agencies manage their entire commercial operations.
+
+The product combines three integrated systems:
+
+MODULE A — BRAND DEAL OPERATIONS
+- Sponsorship CRM.
+- Brand relationship management.
+- Deal pipeline.
+- Contract management.
+- Deliverable tracking.
+- Revision management.
+- Invoice management.
+- Payment tracking.
+- Follow-up automation.
+
+MODULE B — COMPLIANCE INTELLIGENCE
+- Sponsored content disclosure checks.
+- AI-generated content disclosure assessment.
+- Brand guideline verification.
+- Contract obligation tracking.
+- Content usage rights.
+- Licensing expiry alerts.
+- Region-specific compliance checklists.
+- Compliance history and reports.
+
+MODULE C — CREATOR BUSINESS INTELLIGENCE
+- Revenue analytics.
+- Deal performance.
+- Brand profitability.
+- Income and expense tracking.
+- Rate card management.
+- Revenue forecasting.
+- Business performance reports.
+
+All three modules must work together as ONE integrated product.
+
+Do not create three disconnected applications.
+
+## Brand Identity
+
+Use a centrally configurable brand identity.
+
+Temporary brand name: [BRAND_NAME]
+
+Create:
+- A distinctive professional wordmark.
+- A recognizable geometric brand symbol.
+- A consistent favicon.
+- A professional icon system.
+- A distinctive visual identity.
+- A coherent design system.
+
+Do not use generic AI-generated logos, robot symbols, brain icons, or artificial intelligence clichés.
+
+The brand should feel established, premium, trustworthy, sophisticated, and internationally competitive.
+
+Tagline direction:
+
+"Run Your Creator Business. Not Just Your Content."
+
+The name, logo, tagline, and brand assets must be centrally configurable.
+
+---
+
+# PART 2 — STRICT DESIGN REFERENCE INSTRUCTIONS
+
+IMPORTANT: The six uploaded reference images are the PRIMARY visual design references.
+
+Follow their visual language closely.
+
+Do not independently invent another design direction.
+
+## Main Color System
+
+Use the following design palette as the starting point:
+
+- Primary Forest Green: #06382D
+- Deep Emerald: #042D24
+- Dark Green: #05271F
+- Lime Accent: #A5E52D
+- Lime Hover: #8FCB20
+- Pure White: #FFFFFF
+- Soft Background: #F4F6F3
+- Light Surface: #FAFBF9
+- Primary Text: #12241E
+- Secondary Text: #69756F
+- Borders: #E4EAE5
+- Success: #36A86C
+- Warning: #E6A83A
+- Error: #DC5C5C
+
+Keep the primary brand consistent across the marketing website, authentication pages, dashboard, billing pages, and admin panel.
+
+## Typography
+
+Use a professional geometric sans-serif typography system.
+
+Preferred:
+- Manrope for headings.
+- Inter for body text and interface elements.
+
+Typography must have:
+- Large, elegant headlines.
+- Excellent readability.
+- Consistent font weights.
+- Strong visual hierarchy.
+- Proper line spacing.
+- No unnecessarily oversized headings.
+
+Use proper Bengali font support, preferably Hind Siliguri or Noto Sans Bengali, for Bengali interface content.
+
+## Landing Page Visual Direction
+
+Recreate the overall layout language of the provided reference images:
+
+1. Dark forest-green hero section.
+2. Minimal navigation with a small distinctive logo.
+3. Large centered headline.
+4. Highlight important headline words in lime green.
+5. Short supporting paragraph.
+6. Lime primary CTA.
+7. Secondary outlined CTA.
+8. Subtle grid decoration only where appropriate.
+9. Large realistic product dashboard preview.
+10. Light-colored sections below the hero.
+11. Minimalist feature illustrations.
+12. Professional integration showcase.
+13. Pricing cards.
+14. FAQ section.
+15. Strong final CTA.
+16. Premium footer.
+
+The hero should showcase the ACTUAL product dashboard UI, not a random stock image.
+
+Use the actual application interface inside the product preview.
+
+## Dashboard Visual Direction
+
+Follow the dashboard reference image:
+
+- Light off-white workspace.
+- White rounded cards.
+- Dark emerald account summary panel.
+- Lime-green active navigation.
+- Clean sidebar.
+- Thin borders.
+- Subtle shadows.
+- Minimal line icons.
+- Carefully balanced spacing.
+- Professional charts.
+- Compact but readable information density.
+
+Suggested border radius:
+- Cards: 12–16px.
+- Buttons: 8–10px.
+- Inputs: 8px.
+- Large panels: 16–20px.
+
+Use Lucide icons consistently.
+
+Do not mix random icon styles.
+
+## STRICT ANTI-AI-SLOP RULES
+
+This is extremely important.
+
+NEVER:
+- Use generic purple/blue AI SaaS gradients.
+- Use excessive glassmorphism.
+- Use random floating decorative elements.
+- Use glowing neon borders.
+- Use excessive rounded pill buttons.
+- Use emoji as interface icons.
+- Use generic AI robot illustrations.
+- Use random gradient blobs.
+- Use oversized empty sections.
+- Use repetitive feature cards everywhere.
+- Use fake testimonials.
+- Use fake customer logos.
+- Use fabricated user statistics.
+- Use fake transaction data presented as real.
+- Use generic template-like landing pages.
+
+Do not make every section look identical.
+
+Use carefully designed compositions, asymmetrical layouts where appropriate, editorial typography, subtle transitions, and genuine product screenshots.
+
+The result must resemble a premium financial technology or enterprise SaaS company, adapted specifically for creators.
+
+---
+
+# PART 3 — PUBLIC WEBSITE
+
+Create a complete, responsive marketing website.
+
+## Navigation
+
+- Brand Logo
+- Product
+- Features
+- Solutions
+- Pricing
+- Resources
+- Login
+- Get Started
+
+Use a sticky navigation bar with subtle scroll behavior.
+
+## Hero Section
+
+Headline direction:
+
+"Your Creator Business.
+Under Control."
+
+Highlight "Under Control" in lime green.
+
+Supporting copy:
+
+"Manage brand partnerships, contracts, compliance, deliverables and revenue — all from one intelligent workspace."
+
+Primary CTA: Start Free
+
+Secondary CTA: Explore Platform
+
+Below the hero, show a realistic preview of the actual creator dashboard.
+
+## Section 2 — Trust and Value
+
+Explain the operational problems creators experience:
+
+- Lost brand opportunities.
+- Forgotten deliverables.
+- Delayed payments.
+- Unorganized contracts.
+- Missing disclosures.
+- Unclear business performance.
+
+Do not fabricate customer counts or testimonials.
+
+## Section 3 — Three Integrated Pillars
+
+Present the three modules with professional custom illustrations or actual interface previews.
+
+A. Deal Operations
+B. Compliance Intelligence
+C. Business Intelligence
+
+Each module should have its own distinctive composition.
+
+## Section 4 — Product Showcase
+
+Show real interface previews of:
+- Deal Pipeline.
+- Brand Deal Details.
+- Compliance Center.
+- Contract Workspace.
+- Payment Tracker.
+- Revenue Analytics.
+
+## Section 5 — Workflow
+
+Show how the platform works:
+
+Brand Opportunity → Deal Created → Contract Reviewed → Deliverables Scheduled → Compliance Checked → Content Delivered → Invoice Sent → Payment Received.
+
+Use a clean visual workflow.
+
+## Section 6 — Integrations
+
+Show integration categories and supported connections.
+
+Potential integrations:
+- Gmail.
+- Google Calendar.
+- YouTube.
+- Instagram.
+- TikTok.
+- Google Drive.
+- Dropbox.
+
+Only label an integration as connected or available after actual implementation and authorization.
+
+Do not fake integrations.
+
+## Section 7 — Pricing
+
+Create configurable pricing plans.
+
+Suggested initial plans:
+
+STARTER
+- Limited active deals.
+- Basic CRM.
+- Basic invoice tracking.
+- Basic dashboard.
+
+PRO
+- More active deals.
+- AI deal extraction.
+- Compliance assistance.
+- Contract management.
+- Payment reminders.
+- Advanced analytics.
+
+STUDIO
+- Multiple workspaces or team members.
+- Agency workflows.
+- Advanced permissions.
+- Advanced reporting.
+- Higher usage limits.
+
+Plan prices, currency, billing intervals, features, usage limits, trial length, and promotional offers must be editable from the admin panel.
+
+Do not hardcode pricing.
+
+## Section 8 — FAQ
+
+Include:
+- What is this platform?
+- Who should use it?
+- Is it suitable for small creators?
+- How does AI deal extraction work?
+- Does it provide legal advice?
+- How does compliance checking work?
+- Can I manage multiple brands?
+- How do payments work?
+- Can I cancel my subscription?
+- Is my data secure?
+
+## Section 9 — Final CTA
+
+A premium dark-green CTA section.
+
+Headline:
+
+"Build a More Organized Creator Business."
+
+Button: Get Started
+
+## Footer
+
+Include:
+- Product.
+- Features.
+- Pricing.
+- About.
+- Contact.
+- Help Center.
+- Terms of Service.
+- Privacy Policy.
+- Cookie Policy.
+- Refund Policy.
+- Acceptable Use Policy.
+- Compliance Disclaimer.
+- Security.
+
+---
+
+# PART 4 — CUSTOMER AUTHENTICATION AND ONBOARDING
+
+Build real authentication using Supabase Auth.
+
+Required:
+- Email/password registration.
+- Email verification.
+- Login.
+- Logout.
+- Forgot password.
+- Password reset.
+- Session persistence.
+- Protected routes.
+- Role-based access.
+- Account settings.
+
+Social login can be added when credentials are available.
+
+## Creator Onboarding
+
+After registration, guide the creator through a simple onboarding process.
+
+Collect:
+- Creator name.
+- Business or creator brand name.
+- Country.
+- Time zone.
+- Preferred language.
+- Creator type.
+- Main content platforms.
+- Approximate audience size (optional).
+- Main business goals.
+- Currency preference.
+
+Creator types:
+- YouTuber.
+- Instagram Creator.
+- TikTok Creator.
+- UGC Creator.
+- Podcaster.
+- Influencer.
+- Educator.
+- Creator Agency.
+- Other.
+
+Support:
+- English.
+- Bengali.
+
+Make the onboarding easy for Bangladeshi users.
+
+Default interface language can be English, with a clearly accessible Bengali language switch.
+
+Never force users to provide unnecessary personal information.
+
+---
+
+# PART 5 — COMPLETE CREATOR DASHBOARD
+
+The dashboard must be a real working application connected to Supabase.
+
+## Main Layout
+
+Left sidebar navigation:
+
+1. Overview
+2. Deals
+3. Brands
+4. Contracts
+5. Deliverables
+6. Compliance Center
+7. Invoices
+8. Payments
+9. Analytics
+10. Rate Cards
+11. Documents
+12. Automations
+13. Integrations
+14. Settings
+
+Top navigation:
+- Global search.
+- Notifications.
+- Quick Create.
+- Help.
+- User profile.
+
+## Dashboard Overview
+
+Create a polished overview with:
+
+Metric cards:
+- Total Revenue.
+- Pending Payments.
+- Active Deals.
+- Completed Campaigns.
+
+Include:
+- Revenue chart.
+- Deal pipeline overview.
+- Upcoming deadlines.
+- Pending approvals.
+- Recent activity.
+- Outstanding invoices.
+- Compliance alerts.
+
+Every metric must use real user data from Supabase.
+
+Use empty states for new accounts instead of fake statistics.
+
+Provide a clear Quick Start section for new creators.
+
+---
+
+# PART 6 — BRAND DEAL OPERATIONS
+
+This is the primary business module.
+
+## 6.1 Deal Management
+
+Users can:
+- Create a deal.
+- Edit a deal.
+- Delete or archive a deal.
+- Assign a brand.
+- Set deal value.
+- Set currency.
+- Add campaign details.
+- Set deadlines.
+- Add notes.
+- Upload related files.
+- Track deal status.
+
+Deal pipeline stages:
+
+- Lead.
+- Negotiation.
+- Confirmed.
+- In Production.
+- Submitted.
+- Revision Requested.
+- Approved.
+- Invoiced.
+- Paid.
+- Cancelled.
+
+Provide:
+- Kanban view.
+- Table view.
+- Search.
+- Filters.
+- Sorting.
+- Pagination.
+
+## 6.2 AI Deal Inbox
+
+Create a dedicated AI-assisted deal extraction workspace.
+
+Users can:
+- Paste an email.
+- Upload a PDF.
+- Upload a contract.
+- Manually enter deal information.
+
+AI should extract:
+- Brand name.
+- Campaign name.
+- Compensation.
+- Deliverables.
+- Platforms.
+- Deadlines.
+- Usage rights.
+- Exclusivity terms.
+- Revision limits.
+- Payment terms.
+- Disclosure requirements.
+
+IMPORTANT:
+AI extraction must never silently create or confirm a deal.
+
+Show extracted information in an editable review interface.
+
+Require explicit user approval before saving.
+
+Mark uncertain or missing information.
+
+## 6.3 Brand CRM
+
+Brand records must include:
+- Brand name.
+- Contact person.
+- Email.
+- Website.
+- Industry.
+- Contact history.
+- Associated deals.
+- Total revenue.
+- Outstanding payments.
+- Notes.
+- Files.
+
+Allow multiple contacts per brand.
+
+## 6.4 Contract Manager
+
+Features:
+- Upload PDF.
+- Store documents securely.
+- Extract key terms using AI.
+- Show obligations.
+- Track deadlines.
+- Identify usage rights.
+- Identify exclusivity clauses.
+- Identify payment terms.
+- Highlight unusual or missing information.
+- Compare extracted obligations with deal records.
+
+Include an explicit disclaimer that AI contract analysis is informational and is not legal advice.
+
+## 6.5 Deliverable Manager
+
+Allow users to create campaign deliverables:
+
+- YouTube video.
+- YouTube Short.
+- Instagram Reel.
+- Instagram Story.
+- TikTok video.
+- Podcast integration.
+- Blog post.
+- Other.
+
+Each deliverable should have:
+- Due date.
+- Platform.
+- Content URL.
+- Submission status.
+- Approval status.
+- Revision notes.
+- Attached files.
+
+Create calendar and list views.
+
+## 6.6 Revision Management
+
+Allow users to:
+- Record revision requests.
+- Add feedback.
+- Attach reference files.
+- Track revision rounds.
+- Mark revisions completed.
+- Record final approval.
+
+## 6.7 Invoice Management
+
+Features:
+- Create invoice.
+- Invoice numbering.
+- Brand details.
+- Creator business details.
+- Currency.
+- Line items.
+- Taxes as configurable fields.
+- Due date.
+- Payment terms.
+- Download PDF.
+- Invoice status.
+- Payment history.
+
+Never invent tax rates or tax compliance rules.
+
+---
+
+# PART 7 — COMPLIANCE INTELLIGENCE
+
+Create a dedicated Compliance Center.
+
+This should be one of the product's major differentiators.
+
+## 7.1 Sponsored Content Disclosure
+
+Provide configurable checklists for:
+- Paid partnerships.
+- Gifted products.
+- Affiliate promotions.
+- Sponsored videos.
+- Sponsored social posts.
+- Brand collaborations.
+
+Detect missing disclosure language from user-provided content.
+
+Show:
+- Identified sponsorship.
+- Disclosure requirement category.
+- Suggested disclosure placement.
+- Relevant platform.
+- Review status.
+
+## 7.2 AI Content Disclosure Assessment
+
+Allow users to upload or submit:
+- Video.
+- Audio.
+- Image.
+- Caption.
+- Script.
+
+AI should assist in identifying whether the content may require AI-generated or manipulated content disclosure.
+
+Include:
+- Assessment result.
+- Reasons.
+- Confidence level.
+- Relevant jurisdiction.
+- Recommended next action.
+
+Do not automatically label all AI-assisted content as legally requiring disclosure.
+
+Differentiate:
+- AI-generated content.
+- AI-manipulated content.
+- Ordinary editing.
+- Synthetic or deepfake content.
+
+Allow manual review and override.
+
+## 7.3 Brand Guideline Verification
+
+Users can upload brand guidelines.
+
+Extract:
+- Prohibited words.
+- Required phrases.
+- Logo usage requirements.
+- Product naming requirements.
+- Visual requirements.
+- Mandatory disclosures.
+- Content restrictions.
+
+Allow a creator to submit their script or caption for guideline checking.
+
+Show specific violations and suggested corrections.
+
+## 7.4 Usage Rights Manager
+
+Track:
+- Content ownership.
+- License start date.
+- License end date.
+- Territory.
+- Platform.
+- Organic usage rights.
+- Paid advertising rights.
+- Exclusivity.
+- Whitelisting permissions.
+- Renewal terms.
+
+Create expiry alerts.
+
+Never claim to detect every unauthorized reuse across the internet unless an actual monitoring integration exists.
+
+## 7.5 Regional Compliance Rules
+
+Create an extensible rule system.
+
+Initial regions:
+- United States.
+- European Union.
+- United Kingdom.
+- Bangladesh.
+- Other jurisdictions.
+
+Support:
+- Effective dates.
+- Source URLs.
+- Rule descriptions.
+- Applicability.
+- Required disclosures.
+- Review dates.
+
+Rules must be configurable and versioned by administrators.
+
+Never invent legal requirements.
+
+Display a visible legal disclaimer:
+
+"Compliance checks are informational tools and do not constitute legal advice or guarantee compliance with any law or platform policy."
+
+---
+
+# PART 8 — CREATOR BUSINESS INTELLIGENCE
+
+## Revenue Analytics
+
+Show:
+- Total earned.
+- Outstanding revenue.
+- Monthly revenue.
+- Revenue by brand.
+- Revenue by platform.
+- Revenue by campaign.
+- Revenue trends.
+
+## Expense Management
+
+Allow creators to record:
+- Production costs.
+- Editing costs.
+- Equipment.
+- Travel.
+- Outsourcing.
+- Other expenses.
+
+Calculate estimated profit.
+
+Clearly distinguish manually recorded data from imported or verified financial data.
+
+## Rate Card Manager
+
+Creators can create and customize their pricing:
+
+- YouTube integration.
+- Dedicated YouTube video.
+- YouTube Shorts.
+- Instagram Reel.
+- Instagram Story.
+- TikTok video.
+- UGC video.
+- Bundle offers.
+
+Allow exporting a professional PDF rate card.
+
+## Business Reports
+
+Generate monthly and custom date-range reports.
+
+Allow PDF and CSV exports.
+
+## Revenue Forecasting
+
+Provide estimates based on historical deal data.
+
+Label forecasts as estimates, not guaranteed future income.
+
+---
+
+# PART 9 — AUTOMATIONS AND NOTIFICATIONS
+
+Create a functional automation engine.
+
+Examples:
+
+- Deal deadline approaching.
+- Invoice overdue.
+- Payment due soon.
+- Usage rights expiring.
+- Revision requested.
+- Contract awaiting approval.
+- New deal added.
+- Compliance issue detected.
+
+Users can:
+- Enable/disable automation.
+- Configure reminder timing.
+- Choose notification preferences.
+
+Notification channels:
+- In-app notifications.
+- Email notifications when configured.
+
+Do not show successful email delivery unless an actual email provider confirms it.
+
+Use secure background processing for scheduled jobs.
+
+---
+
+# PART 10 — SUPABASE BACKEND
+
+Use Supabase as the primary backend.
+
+Required:
+- Supabase Authentication.
+- PostgreSQL database.
+- Row Level Security.
+- Supabase Storage.
+- Secure server-side functions.
+- Database migrations.
+- Proper relational schema.
+- Realtime updates where useful.
+
+## Suggested Database Tables
+
+- profiles
+- creator_workspaces
+- workspace_members
+- subscriptions
+- subscription_plans
+- brands
+- brand_contacts
+- deals
+- deal_activities
+- contracts
+- contract_obligations
+- deliverables
+- revisions
+- invoices
+- invoice_items
+- payments
+- expenses
+- rate_cards
+- compliance_checks
+- compliance_rules
+- brand_guidelines
+- usage_rights
+- notifications
+- automations
+- integrations
+- uploaded_documents
+- ai_usage_logs
+- support_tickets
+- audit_logs
+- admin_users
+- admin_settings
+- legal_documents
+- payment_transactions
+
+Create suitable foreign keys, indexes, unique constraints, timestamps, and status fields.
+
+Use workspace-based data isolation.
+
+## SECURITY REQUIREMENTS
+
+This is mandatory.
+
+- Enable RLS on all sensitive tables.
+- Users can only access their authorized workspace data.
+- Admin privileges must never depend on frontend-only checks.
+- Verify authorization server-side.
+- Keep service role keys server-side only.
+- Never expose API secrets in frontend code.
+- Validate all inputs.
+- Use secure file upload policies.
+- Restrict private documents.
+- Use signed URLs where appropriate.
+- Validate webhook signatures.
+- Prevent duplicate payment processing.
+- Implement audit logs for sensitive actions.
+- Protect admin routes with server-side authorization.
+
+Do not use a hidden URL as the only admin security mechanism.
+
+---
+
+# PART 11 — UDDOKTAPAY PAYMENT INTEGRATION
+
+Payment integration must support Bangladesh.
+
+Use UddoktaPay as the initial payment gateway.
+
+Implement the integration using its official, current API documentation.
+
+Requirements:
+
+- Configurable merchant credentials.
+- Server-side payment initiation.
+- Hosted payment checkout.
+- Transaction reference generation.
+- Payment verification.
+- Webhook/callback handling according to official documentation.
+- Signature or authenticity verification where supported.
+- Payment status synchronization.
+- Duplicate webhook protection.
+- Transaction logs.
+- Failed payment handling.
+- Cancelled payment handling.
+- Refund status management.
+- Automatic subscription activation only after verified successful payment.
+
+Support available payment methods through the configured UddoktaPay merchant account, including applicable Bangladesh payment methods.
+
+Do not assume every method is enabled.
+
+## Subscription Workflow
+
+1. User selects a plan.
+2. Backend creates a pending subscription.
+3. Backend initiates UddoktaPay checkout.
+4. User completes payment.
+5. Backend verifies payment independently.
+6. Subscription activates.
+7. User receives confirmation.
+8. Invoice or receipt is generated.
+
+Never activate a subscription based only on a frontend success redirect.
+
+Never hardcode payment credentials.
+
+Create environment variables for all secrets.
+
+Support separate sandbox and production configurations where available.
+
+---
+
+# PART 12 — COMPLETE SUPER ADMIN CONTROL CENTER
+
+Create a completely separate administrative application.
+
+Suggested route:
+
+/control-center
+
+This is NOT a customer dashboard.
+
+It must have independent navigation, permissions, layouts, and authorization.
+
+Only authorized super administrators can access it.
+
+## Admin Overview
+
+Display:
+- Total registered users.
+- Active subscribers.
+- Trial users.
+- Monthly recurring revenue.
+- Subscription cancellations.
+- Payment success rate.
+- Failed transactions.
+- AI usage.
+- Storage usage.
+- New registrations.
+- Recent administrative activity.
+
+Use real database information.
+
+## User Management
+
+Admin can:
+- Search users.
+- View profiles.
+- View subscription status.
+- View account activity.
+- Suspend accounts.
+- Restore accounts.
+- Change plan.
+- Extend trial.
+- Adjust subscription expiration.
+- View workspace information.
+
+Sensitive actions require confirmation and audit logging.
+
+Never provide unrestricted access to private creator documents by default.
+
+## Subscription Management
+
+Admin can:
+- Create plans.
+- Edit plans.
+- Disable plans.
+- Change prices.
+- Change billing intervals.
+- Configure trial duration.
+- Configure plan features.
+- Configure usage limits.
+- Configure promotional offers.
+- Manage subscription status.
+
+## Payment Management
+
+Admin can:
+- View transactions.
+- Filter transactions.
+- Search transaction IDs.
+- View payment status.
+- View gateway responses.
+- Review failed payments.
+- Manage refund records.
+- Export reports.
+
+Do not allow arbitrary payment status changes without an audited, controlled process.
+
+## AI Configuration
+
+Admin can:
+- Configure AI provider.
+- Configure model selection.
+- Manage API credentials securely.
+- Configure feature-specific AI settings.
+- Set usage limits.
+- Configure token budgets.
+- View usage logs.
+- Configure AI extraction instructions.
+- Configure compliance assessment instructions.
+
+Do not expose API keys in frontend responses.
+
+## Content Management
+
+Admin can manage:
+- Landing page content.
+- Hero headline.
+- CTA labels.
+- Features.
+- Pricing content.
+- FAQ.
+- Testimonials.
+- Footer links.
+- Announcement banners.
+- Blog or resource content.
+
+Do not publish fabricated testimonials or unsupported claims.
+
+## Legal Document Management
+
+Admin can:
+- Edit Terms of Service.
+- Edit Privacy Policy.
+- Edit Refund Policy.
+- Edit Cookie Policy.
+- Edit Acceptable Use Policy.
+- Edit Compliance Disclaimer.
+- Publish new versions.
+- Track effective dates.
+- View accepted versions.
+
+## System Settings
+
+Admin can manage:
+- Brand name.
+- Logo.
+- Favicon.
+- Brand colors.
+- Default language.
+- Supported currencies.
+- Time zone defaults.
+- Support email.
+- Maintenance mode.
+- Registration availability.
+- Feature flags.
+- Global announcements.
+
+## Support Management
+
+Admin can:
+- View support tickets.
+- Change ticket status.
+- Assign tickets.
+- Reply to customers.
+- View ticket history.
+
+## Audit Logs
+
+Record:
+- Admin logins.
+- User suspensions.
+- Subscription modifications.
+- Payment-related actions.
+- Plan modifications.
+- Legal document changes.
+- System configuration changes.
+
+Every sensitive admin action must be attributable to an authorized administrator.
+
+---
+
+# PART 13 — LEGAL PAGES AND POLICIES
+
+Create complete, professionally structured legal pages.
+
+Required public pages:
+
+1. Terms of Service.
+2. Privacy Policy.
+3. Refund and Cancellation Policy.
+4. Cookie Policy.
+5. Acceptable Use Policy.
+6. AI Usage and Limitations Policy.
+7. Compliance Disclaimer.
+8. Data Processing Information.
+9. Intellectual Property Policy.
+10. Security Information.
+
+Important legal requirements:
+
+- Clearly state that the product is a software service.
+- Explain account responsibilities.
+- Explain subscription billing.
+- Explain renewal and cancellation.
+- Explain refunds.
+- Explain data collection.
+- Explain third-party integrations.
+- Explain AI processing.
+- Explain data retention and deletion.
+- Explain uploaded document handling.
+- Explain intellectual property ownership.
+- Explain account suspension.
+- Explain limitation of liability.
+- Explain that AI results may be inaccurate.
+- Explain that compliance tools are not legal advice.
+- Explain that users are responsible for their final disclosures and contractual obligations.
+
+Do not claim GDPR, SOC 2, ISO 27001, or other certification unless actually obtained.
+
+Legal documents must be editable by administrators and support version history.
+
+Require acceptance of applicable legal documents during registration and when material updates require renewed consent.
+
+Store:
+- User ID.
+- Document version.
+- Acceptance timestamp.
+- Applicable consent type.
+
+Do not invent legal company registration information, business addresses, or certifications.
+
+Clearly mark documents as requiring professional legal review before public commercial launch.
+
+---
+
+# PART 14 — MOBILE RESPONSIVENESS AND ACCESSIBILITY
+
+The product must work properly on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Mobile dashboard:
+- Collapsible sidebar or mobile navigation.
+- Responsive cards.
+- Touch-friendly controls.
+- Properly adapted charts.
+- Responsive tables.
+- Accessible forms.
+
+Accessibility:
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Sufficient color contrast.
+- Accessible form labels.
+- Helpful error messages.
+- Screen-reader-friendly icons.
+
+Bangladeshi creators must be able to use the interface comfortably, even without advanced technical knowledge.
+
+Use clear wording and explain technical concepts through contextual help.
+
+---
+
+# PART 15 — ANIMATIONS AND INTERACTIONS
+
+Use refined, professional animations.
+
+Include:
+- Smooth page transitions.
+- Subtle hover effects.
+- Animated dropdowns.
+- Smooth sidebar interactions.
+- Elegant modal transitions.
+- Chart loading animations.
+- Progress indicators.
+- Skeleton loading states.
+- Subtle button feedback.
+- Scroll-based landing page reveals.
+- Smooth navigation behavior.
+
+Use Framer Motion or an equivalent lightweight animation library if appropriate.
+
+Animations must be smooth and restrained.
+
+Avoid excessive motion.
+
+Respect reduced-motion accessibility preferences.
+
+Do not sacrifice performance for animation.
+
+---
+
+# PART 16 — TECHNICAL ARCHITECTURE
+
+Use a maintainable, scalable architecture.
+
+Preferred stack:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Supabase.
+- PostgreSQL.
+- Supabase Auth.
+- Supabase Storage.
+- Server-side API routes or secure backend functions.
+- Lucide React icons.
+- Recharts for analytics.
+- Framer Motion for animations.
+
+Use a clear separation between:
+- Public website.
+- Customer application.
+- Admin application.
+- Backend services.
+- Payment services.
+- AI services.
+
+Create reusable components and centralized design tokens.
+
+Use environment variables.
+
+Provide:
+- .env.example
+- Database migrations.
+- RLS policies.
+- Setup documentation.
+- API integration documentation.
+- Deployment instructions.
+
+Do not put sensitive credentials in source code.
+
+---
+
+# PART 17 — FUNCTIONALITY AND QUALITY REQUIREMENTS
+
+This is a real application, not a visual mockup.
+
+Every visible button must perform its intended action.
+
+Every form must validate and save real data.
+
+Every dashboard section must be connected to its actual data source.
+
+Every navigation item must lead to a working page.
+
+Every modal must work.
+
+Every search and filter must work.
+
+Every create, update, delete, archive, and export operation must work where provided.
+
+Do not create:
+- Fake buttons.
+- Placeholder links.
+- Nonfunctional integrations.
+- Fake payment success.
+- Fake AI processing.
+- Static dashboard numbers presented as real data.
+- Hardcoded admin access.
+- Client-only subscription activation.
+
+If a feature requires an external API credential, build the integration architecture and clearly show its configuration status.
+
+If an external API is unavailable, provide an honest manual workflow rather than pretending it works.
+
+Use realistic empty states, loading states, success states, and error states.
+
+---
+
+# PART 18 — DEVELOPMENT EXECUTION PLAN
+
+Build in the following order:
+
+PHASE 1
+- Establish design system.
+- Build public landing page.
+- Build responsive navigation.
+- Build reusable components.
+- Build authentication UI.
+
+PHASE 2
+- Connect Supabase.
+- Build authentication.
+- Build database schema.
+- Configure RLS.
+- Build creator onboarding.
+
+PHASE 3
+- Build creator dashboard.
+- Build brands.
+- Build deal pipeline.
+- Build contracts.
+- Build deliverables.
+- Build revisions.
+
+PHASE 4
+- Build compliance center.
+- Build AI document extraction.
+- Build brand guideline analysis.
+- Build usage rights management.
+
+PHASE 5
+- Build invoices.
+- Build payments.
+- Build revenue analytics.
+- Build notifications.
+- Build automations.
+
+PHASE 6
+- Integrate UddoktaPay.
+- Build subscriptions.
+- Build payment verification.
+- Build webhook handling.
+
+PHASE 7
+- Build the separate Super Admin Control Center.
+- Build user management.
+- Build plan management.
+- Build payment management.
+- Build AI configuration.
+- Build CMS.
+- Build legal management.
+- Build audit logs.
+
+PHASE 8
+- Test all workflows.
+- Test RLS.
+- Test role permissions.
+- Test payment scenarios.
+- Test responsive layouts.
+- Test error handling.
+- Test accessibility.
+- Fix all major bugs.
+
+---
+
+# FINAL NON-NEGOTIABLE INSTRUCTIONS
+
+1. Treat the uploaded six images as the primary visual reference.
+2. Preserve their deep emerald, lime, white, and light-gray design language.
+3. Build a genuinely branded product, not a generic SaaS template.
+4. Create a polished public website and a separate application experience.
+5. Build the complete three-pillar creator business system.
+6. Connect the application to Supabase.
+7. Integrate UddoktaPay securely.
+8. Build a private, fully functional Super Admin Control Center.
+9. Include all legal pages.
+10. Ensure responsive desktop and mobile experiences.
+11. Never fake a working feature.
+12. Never invent user statistics, reviews, integrations, or certifications.
+13. Do not skip database security.
+14. Do not leave major features as nonfunctional placeholders.
+15. Keep the code modular, maintainable, and documented.
+
+FIRST PRIORITY: Make the visual design exceptionally polished and faithful to the supplied references.
+
+SECOND PRIORITY: Build the complete working application with real backend functionality.
+
+THIRD PRIORITY: Test the entire user journey, payment lifecycle, security, and admin workflows.
+
+Do not stop after generating the landing page.
+
+Do not stop after generating a dashboard screenshot.
+
+Continue building the actual connected product.
+
+The final result should feel like a serious, established international SaaS company with its own recognizable identity, premium interface, reliable business workflows, and professional engineering.
